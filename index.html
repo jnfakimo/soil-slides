@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>SOIL 從可視化邁向可識化｜教學簡報</title>
+  <style>
+    :root { --accent:#2d6a4f; }
+    * { box-sizing:border-box; }
+    body { margin:0; font-family:"Microsoft JhengHei","PingFang TC",system-ui,sans-serif; color:#1b1b1b; background:#f4f6f5; }
+    header { background:var(--accent); color:#fff; padding:28px 20px; text-align:center; }
+    header h1 { margin:0 0 6px; font-size:1.6rem; }
+    header p { margin:0; opacity:.9; font-size:.95rem; }
+    main { max-width:980px; margin:0 auto; padding:20px; }
+    .bar { display:flex; gap:12px; flex-wrap:wrap; justify-content:center; margin:18px 0; }
+    .btn { display:inline-block; padding:10px 18px; border-radius:8px; text-decoration:none; font-weight:600; }
+    .btn-primary { background:var(--accent); color:#fff; }
+    .btn-ghost { background:#fff; color:var(--accent); border:1px solid var(--accent); }
+    .viewer { width:100%; height:78vh; border:1px solid #cfd8d3; border-radius:10px; background:#fff; }
+    .note { font-size:.85rem; color:#566; text-align:center; margin-top:14px; }
+    footer { text-align:center; padding:24px; color:#789; font-size:.8rem; }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>SOIL 從可視化邁向可識化</h1>
+    <p>AI 時代的 SOIL 教學心法 — 教師研習簡報</p>
+  </header>
+  <main>
+    <div class="bar">
+      <a class="btn btn-primary" href="slides.pdf" download>⬇ 下載 PDF</a>
+      <a class="btn btn-ghost" href="slides.pdf" target="_blank" rel="noopener">↗ 新分頁全螢幕</a>
+    </div>
+    <object class="viewer" data="slides.pdf" type="application/pdf">
+      <iframe class="viewer" src="slides.pdf"></iframe>
+    </object>
+    <p class="note">若瀏覽器未內嵌顯示 PDF，請點上方「下載 PDF」或「新分頁全螢幕」。</p>
+  </main>
+  <footer>由 NotebookLM 生成內容，經 Claude Code 自動建置並發佈於 GitHub Pages。</footer>
+</body>
+</html>
